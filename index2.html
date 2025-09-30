@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <style>
+            div.container{
+                position: relative;
+                background-color: rgb(248, 169, 215);
+                width:80%;
+                height:100px;
+
+            }
+            div.absolute{
+                position: absolute;
+                bottom: 1px;
+                right:3px;
+
+            }
+            .corner{
+                position: absolute;
+            }
+           .top-left {
+            top:5px;
+            left:10px;
+            }
+        .top-right{
+                top:5px;
+                right:10px; 
+            }
+        .bottom-left{
+                bottom:3px;
+                left:3px; 
+            }
+            .center {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+            }
+
+
+        </style>
+    </head>
+
+    <body>
+        <p>this is it</p>
+        <div class="container"> first
+            <div class="absolute"> second</div>
+        <div class="corner top-right">third</div>
+        <div class="corner bottom-left">forth</div>
+        <div class="corner center">center</div>
+        </div>
+    </body>
+</html>
